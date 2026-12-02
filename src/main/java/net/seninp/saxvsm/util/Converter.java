@@ -23,8 +23,8 @@ public class Converter {
 
   private static final String SPACE = " ";
 
-  private static final String IN_FILENAME = "/home/psenin/workspace-seninp/JMLToolkit/data/class_2.txt";
-  private static final String OUT_FILENAME = "/home/psenin/workspace-seninp/JMLToolkit/data/GP2_TRAIN";
+  private static final String IN_FILENAME = "data/class_2.txt";
+  private static final String OUT_FILENAME = "data/GP2_TRAIN";
 
   public static void main(String[] args) throws IOException {
     StringBuffer sb = new StringBuffer(1024 * 512);
